@@ -1,0 +1,9 @@
+{
+  "style": "手绘笔记",
+  "audio": "口播.wav",
+  "subtitles": "字幕.json",
+  "storyboard": "分镜.json",
+  "timeline": "timeline.js",
+  "page": "index.html",
+  "output": "token_手绘笔记.mp4"
+}
